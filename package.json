@@ -1,0 +1,35 @@
+{
+  "name": "typescript-api-lab-charushin",
+  "version": "1.0.0",
+  "description": "Необходимо создать TypeScript React-приложение с использованием React Router (подумайте, что у приложение должно быть больше 1 функции и соответственно 1 страницы), а также с использованием API вашего выбора (смотрите ниже в документации или в архиве). Повторять API с 6 лабы __НЕЛЬЗЯ__",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/41ISR/typescript-api-lab-charushin.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/41ISR/typescript-api-lab-charushin/issues"
+  },
+  "homepage": "https://github.com/41ISR/typescript-api-lab-charushin#readme",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.1",
+    "vite": "^7.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
